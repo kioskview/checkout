@@ -223,7 +223,7 @@
   var q = new URLSearchParams(location.search);
   var manual = true;      // 手動輸入組,高門檻
   var THRESHOLD = 50;       // 優惠門檻(美元);購物金額 $66.45 兩種門檻都符合
-  var CODE = 'K7RM2PT4';        // 與實驗二相同:8 字元,字母+數字
+  var CODE = 'HWNF73K9';        // 8 字元,字母+數字(與實驗二同複雜度)
   var CONF_BASE = 1357;    // 確認碼 = 1357 + 輸錯次數(上限 99),例:1360 代表輸錯 3 次
 
   // 價格一律以「分」計算,避免浮點誤差
@@ -259,7 +259,7 @@
   // 廣告牌(四組版面相同:第一行只差門檻金額,第二行只差手動/自動)
   $('sign').innerHTML = '<span class="l1">Get <span class="hl">20% OFF</span> your purchase of <span class="hl">$' + THRESHOLD + ' or more</span></span>'
     + (manual
-      ? '<span class="l2">Enter promo code <span class="code">K7RM2PT4</span> at checkout!</span>'
+      ? '<span class="l2">Enter promo code <span class="code">HWNF73K9</span> at checkout!</span>'
       : '<span class="l2">Automatically applied at checkout!</span>');
 
   var html = '';
